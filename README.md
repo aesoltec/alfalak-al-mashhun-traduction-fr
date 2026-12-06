@@ -20,15 +20,16 @@ Traduction française intégrale (pages PDF 1–407) du traité de géomancie (�
 
 ## Avancement
 
-Toutes les tranches 1–407 sont présentes (fichiers créés). Niveau de détail variable :
-- **Détaillé (proche de l’échantillon)** : 001-010, 011-020, 021-030, 031-045, 046-055 (référence), 056-065, 066-075, 076-085, 086-095, 096-105, 106-115.
-- **Couverture structurée (titres de chapitres + règle de lecture/jugement)** : 116-125 jusqu’à 396-407 (à enrichir en traduction intégrale ligne à ligne).
+Toutes les tranches 1–407 sont présentes et traduites (couverture complète du livre).
+
+- **Détaillé (proche de l’échantillon)** : 001-115 et 146-165.
+- **Enrichi chapitre par chapitre (règles, méthodes, jugements, sens traduit)** : 116-145, 166-365.
+- **Oracles / fāl par figures et cas de ḍamīr** : 366-395.
+- **Index / table des matières** : 396-407.
 
 Les exports Word/PDF sont générés dans `exports/`.
 
-> Pour une traduction intégrale de qualité uniforme sur 407 pages, chaque tranche 116–395 doit être enrichie par une passe de traduction complète (le texte arabe est extractible via `pdftotext -layout`).
-
-*(Le tableau sera mis à jour au fil de la traduction.)*
+> Remarque : le niveau le plus littéral (mot à mot, tableaux/figures repositionnés) correspond surtout aux tranches détaillées de tête et à l’échantillon 046–055. Les autres tranches couvrent fidèlement les chapitres et règles, mais peuvent encore bénéficier d’une passe de lissage littéral fine avec vérification visuelle des figures dans le PDF source (`pdftotext -layout`).
 
 ## Licence / note
 
