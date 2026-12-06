@@ -22,15 +22,12 @@ Traduction française intégrale (pages PDF 1–407) du traité de géomancie (�
 
 | Tranche | Pages PDF | Statut |
 |---|---:|---|
-| partie001-010 | 1–10 | à faire |
-| partie011-020 | 11–20 | à faire |
-| partie021-030 | 21–30 | à faire |
-| partie031-040 | 31–40 | à faire |
-| partie041-045 | 41–45 | à faire |
+| partie001-010 | 1–10 | brouillon (couverture/préface) |
+| partie011-020 | 11–20 | brouillon (notice bio + introduction) |
+| partie021-030 | 21–30 | brouillon (introduction + chap. figures/tracé) |
+| partie031-045 | 31–45 | à faire |
 | partie046-055 | 46–55 | échantillon de référence (fourni) |
-| partie056-065 | 56–65 | à faire |
-| ... | ... | ... |
-| partie401-407 | 401–407 | à faire |
+| partie056-407 | 56–407 | à faire (par lots de 10 pages) |
 
 *(Le tableau sera mis à jour au fil de la traduction.)*
 
