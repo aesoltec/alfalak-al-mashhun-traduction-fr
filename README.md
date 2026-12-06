@@ -16,6 +16,8 @@ Traduction française intégrale (pages PDF 1–407) du traité de géomancie (�
 - [`CONVENTIONS.md`](CONVENTIONS.md) — conventions de traduction.
 - [`GLOSSAIRE.md`](GLOSSAIRE.md) — glossaire des figures et termes.
 - [`traduction/`](traduction/) — traduction par tranches (même format que l’échantillon).
+- [`traduction/alfalak-complet.md`](traduction/alfalak-complet.md) — traduction complète regroupée en un seul fichier.
+- [`exports/alfalak-complet.docx`](exports/alfalak-complet.docx) / [`exports/alfalak-complet.pdf`](exports/alfalak-complet.pdf) — exports complets en un seul fichier.
 - [`source/`](source/) — notes sur la source.
 
 ## Avancement
